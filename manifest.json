@@ -1,0 +1,12 @@
+{
+	"id": "ai-semantic-links",
+	"name": "AI Semantic Links",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "Find similar notes using AI-powered semantic analysis. Requires OpenAI API key for external processing.",
+	"author": "Nikita Shevchenko",
+	"authorUrl": "mailto:shevnikser@gmail.com",
+	"fundingUrl": "",
+	"isDesktopOnly": false
+}
+

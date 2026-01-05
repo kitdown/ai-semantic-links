@@ -1,0 +1,54 @@
+.similar-notes-list {
+	margin-top: 20px;
+}
+
+.similar-note-item {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 10px;
+	margin: 8px 0;
+	border-radius: 4px;
+	background-color: var(--background-secondary);
+	border: 1px solid var(--background-modifier-border);
+	transition: background-color 0.2s;
+}
+
+.similar-note-item:hover {
+	background-color: var(--background-modifier-hover);
+}
+
+.similar-note-item .internal-link {
+	flex: 1;
+	color: var(--text-normal);
+	text-decoration: none;
+	font-weight: 500;
+}
+
+.similar-note-item .internal-link:hover {
+	color: var(--text-accent);
+}
+
+.similarity-badge {
+	padding: 4px 12px;
+	border-radius: 12px;
+	font-weight: 600;
+	font-size: 0.9em;
+	margin-left: 10px;
+}
+
+.similarity-badge.high-similarity {
+	background-color: rgba(46, 160, 67, 0.2);
+	color: rgb(46, 160, 67);
+}
+
+.similarity-badge.medium-similarity {
+	background-color: rgba(255, 193, 7, 0.2);
+	color: rgb(255, 193, 7);
+}
+
+.similarity-badge.low-similarity {
+	background-color: rgba(255, 152, 0, 0.2);
+	color: rgb(255, 152, 0);
+}
+
