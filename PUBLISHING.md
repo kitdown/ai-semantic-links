@@ -90,10 +90,9 @@ The following files MUST be attached as separate assets (not just in source.zip)
   "name": "AI Semantic Links",
   "author": "Nikita Shevchenko",
   "description": "Find similar notes using AI-powered semantic analysis. Requires OpenAI API key for external processing.",
-  "repo": "your-github-username/ai-semantic-links"
+  "repo": "kitdown/ai-semantic-links"
 }
 ```
-- [ ] Replace `your-github-username` with actual GitHub username
 
 ### Step 3: Create Pull Request
 - [ ] Use the PR template checklist
@@ -190,4 +189,4 @@ For future updates:
 
 **Your Contact:**
 - Email: shevnikser@gmail.com
-- GitHub: (add your username)
+- GitHub: https://github.com/kitdown

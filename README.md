@@ -110,7 +110,7 @@ npm run build
 ## Support
 
 For bug reports, feature requests, or questions:
-- GitHub Issues: [Create an issue](https://github.com/your-username/ai-semantic-links/issues)
+- GitHub Issues: [Create an issue](https://github.com/kitdown/ai-semantic-links/issues)
 - Email: shevnikser@gmail.com
 
 ## License
